@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data (large files - download locally)
+data/raw/
+data/processed/
+data/tokenizer/
+
+# Training artifacts
+checkpoints/
+checkpoints-test/
+logs/
+logs-test/
+
+# Test mode data
+data/test-raw/
+data/test-processed/
+data/test-tokenizer/
+
+# Pytest
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
